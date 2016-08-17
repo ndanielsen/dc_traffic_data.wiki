@@ -1,3 +1,3 @@
 Potential FOIA Request
 
-- What data was given to parkmobile app?
+- What data such as parking zone and rules was given to parkmobile app? What is the revenue per parking meter machine unit?
